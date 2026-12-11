@@ -1,8 +1,7 @@
 ### only paranoids survive.
 
 <div align="right">
-  <img src="https://github.com/user-attachments/assets/65cbdb2e-153b-48e3-8955-96f1a9dd72fe" width="110" /><br>
-  <img src="https://raw.githubusercontent.com/ruslanfridenli/ruslanfridenli/main/langs.svg" width="120" />
+  <img src="https://github.com/user-attachments/assets/65cbdb2e-153b-48e3-8955-96f1a9dd72fe" width="120" />
 </div>
 
 indie builder based in germany. shipping small, focused tools for web, ios, and crypto — built to solve real everyday friction without bloat.
@@ -11,15 +10,6 @@ indie builder based in germany. shipping small, focused tools for web, ios, and 
 
 > [!NOTE]
 > **focused on** local-first web tools, cozy ios widgets, and crypto dashboards — zero bloat, real friction only.
-
-### tech stack
-
-[![typescript](https://skillicons.dev/icons?i=typescript)](https://www.typescriptlang.org)
-[![javascript](https://skillicons.dev/icons?i=javascript)](https://developer.mozilla.org/docs/Web/JavaScript)
-[![swift](https://skillicons.dev/icons?i=swift)](https://www.swift.org)
-[![css](https://skillicons.dev/icons?i=css)](https://developer.mozilla.org/docs/Web/CSS)
-[![html](https://skillicons.dev/icons?i=html)](https://developer.mozilla.org/docs/Web/HTML)
-[![webassembly](https://skillicons.dev/icons?i=wasm)](https://webassembly.org)
 
 <details><summary><b>..also</b></summary>
 
