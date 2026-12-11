@@ -4,11 +4,9 @@
   <img src="https://github.com/user-attachments/assets/65cbdb2e-153b-48e3-8955-96f1a9dd72fe" width="110" />
 </div>
 
-![hero](https://raw.githubusercontent.com/ruslanfridenli/ruslanfridenli/main/hero.svg)
+[![stack](https://skillicons.dev/icons?i=typescript,javascript,swift,css,html)](https://github.com/ruslanfridenli?tab=repositories)
 
 indie builder based in germany — small, focused tools for web, ios, and crypto.
-
-[![stack](https://skillicons.dev/icons?i=typescript,javascript,swift,css,html)](https://github.com/ruslanfridenli?tab=repositories)
 
 ![term](https://raw.githubusercontent.com/ruslanfridenli/ruslanfridenli/main/term.svg)
 
