@@ -1,8 +1,11 @@
 ### only paranoids survive.
 
-![term](https://raw.githubusercontent.com/ruslanfridenli/ruslanfridenli/main/term.svg)
+<div align="right">
+  <img src="https://github.com/user-attachments/assets/65cbdb2e-153b-48e3-8955-96f1a9dd72fe" width="110" /><br>
+  <img src="https://raw.githubusercontent.com/ruslanfridenli/ruslanfridenli/main/langs.svg" width="120" />
+</div>
 
-![image](https://github.com/user-attachments/assets/65cbdb2e-153b-48e3-8955-96f1a9dd72fe)
+![term](https://raw.githubusercontent.com/ruslanfridenli/ruslanfridenli/main/term.svg)
 
 indie builder based in germany. shipping small, focused tools for web, ios, and crypto — built to solve real everyday friction without bloat.
 
