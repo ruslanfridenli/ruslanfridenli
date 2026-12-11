@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="280" viewBox="0 0 120 280" font-family="ui-monospace,'Cascadia Code',Consolas,monospace">
+  <defs>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- ts -->
+  <g>
+    <rect x="37" y="8" width="46" height="46" rx="11" fill="#3178c6"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="3.2s" begin="0s" repeatCount="indefinite"/>
+    <text x="60" y="39" font-size="19" font-weight="700" fill="#fff" text-anchor="middle">ts</text>
+  </g>
+  <!-- js -->
+  <g>
+    <rect x="37" y="64" width="46" height="46" rx="11" fill="#f1e05a"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="3.2s" begin="0.5s" repeatCount="indefinite"/>
+    <text x="60" y="95" font-size="19" font-weight="700" fill="#3b2f00" text-anchor="middle">js</text>
+  </g>
+  <!-- swift -->
+  <g>
+    <rect x="37" y="120" width="46" height="46" rx="11" fill="#fa7343"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="3.2s" begin="1s" repeatCount="indefinite"/>
+    <text x="60" y="151" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">swift</text>
+  </g>
+  <!-- css -->
+  <g>
+    <rect x="37" y="176" width="46" height="46" rx="11" fill="#264de4"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="3.2s" begin="1.5s" repeatCount="indefinite"/>
+    <text x="60" y="207" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">css</text>
+  </g>
+  <!-- web3 -->
+  <g>
+    <rect x="37" y="232" width="46" height="46" rx="11" fill="#627eea"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="3.2s" begin="2s" repeatCount="indefinite"/>
+    <text x="60" y="263" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">web3</text>
+  </g>
+</svg>
