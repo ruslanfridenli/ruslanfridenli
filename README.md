@@ -8,6 +8,8 @@
 
 indie builder based in germany — small, focused tools for web, ios, and crypto.
 
+![langs](https://raw.githubusercontent.com/ruslanfridenli/ruslanfridenli/main/langs.svg)
+
 ![term](https://raw.githubusercontent.com/ruslanfridenli/ruslanfridenli/main/term.svg)
 
 ### selected builds
